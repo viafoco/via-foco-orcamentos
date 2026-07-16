@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#111111" />
+  <title>Via Foco Orçamentos</title>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="logo-via-foco.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <img src="logo-via-foco.png" alt="Via Foco" />
+        <div>
+          <strong>Via Foco</strong>
+          <small>Orçamentos</small>
+        </div>
+      </div>
+      <nav id="menu">
+        <button data-page="dashboard" class="active">Painel</button>
+        <button data-page="orcamentos">Orçamentos</button>
+        <button data-page="vendas">Vendas</button>
+        <button data-page="clientes">Clientes</button>
+        <button data-page="servicos">Serviços</button>
+        <button data-page="produtos">Produtos</button>
+        <button data-page="fotografos">Fotógrafos</button>
+        <button data-page="fornecedores">Fornecedores</button>
+        <button data-page="empresa">Empresa</button>
+        <button data-page="backup">Backup</button>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="page-title">Painel</h1>
+          <p id="page-subtitle">Gestão de orçamentos, vendas e recibos</p>
+        </div>
+        <button class="primary" id="quick-quote">+ Novo orçamento</button>
+      </header>
+
+      <section id="content"></section>
+    </main>
+  </div>
+
+  <template id="modal-template">
+    <div class="modal-backdrop">
+      <div class="modal">
+        <div class="modal-header">
+          <h2></h2>
+          <button class="icon-button close-modal">×</button>
+        </div>
+        <div class="modal-body"></div>
+      </div>
+    </div>
+  </template>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "Via Foco Orçamentos",
+  "short_name": "Via Foco",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0d0d0d",
+  "theme_color": "#111111",
+  "icons": [
+    {
+      "src": "logo-via-foco.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
